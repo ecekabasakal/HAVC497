@@ -16,3 +16,5 @@
 *.pidb
 *.user
 .DS_Store
+.vscode/
+*.slnx
