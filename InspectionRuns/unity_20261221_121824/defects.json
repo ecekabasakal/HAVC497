@@ -1,0 +1,665 @@
+{
+  "record": "drone-based general visual inspection of the fuselage skin (simulation)",
+  "aircraft": {
+    "model": "De Havilland Canada Dash 8-400 (Q400)",
+    "identification": "simulated fuselage section (no registration)",
+    "inspected_area": "fuselage section x -6 to 6 m, radius 1.345 m, nose towards +x"
+  },
+  "inspection_date": "2026-12-21 12:18:24",
+  "record_created": "2026-12-21 12:24:19",
+  "time_zone": "+03",
+  "run": "unity_20261221_121824",
+  "review_status": "not reviewed",
+  "frame": "hangar frame (m); x along the fuselage axis; angle around the fuselage from the top, positive towards +y; clock positions looking forward",
+  "fuselage": {
+    "axis_y": 8.0,
+    "axis_z": 2.12,
+    "radius": 1.345,
+    "x_min": -6.0,
+    "x_max": 6.0
+  },
+  "detections": "colour detector (dark red-brown patches)",
+  "position_from": "estimated camera pose (UWB position, orientation from the simulator), x_est..qw_est in images.csv",
+  "images": 20,
+  "skin_covered_share": 0.686,
+  "skin_in_two_images_share": 0.421,
+  "confirmation": {
+    "rule": "confirmed: detected in two or more images; single view: in one, though other images show the place too; one image only: in the only image that shows the place",
+    "confirmed": 5,
+    "single view": 0,
+    "one image only": 0,
+    "second_look": []
+  },
+  "review_checklist": {
+    "damage_type": "Is the defect correctly identified (dent, scratch, lightning strike mark, paint damage)?",
+    "surface_condition": "Is there visible deformation, material loss or discoloration?",
+    "surrounding_area": "Are there other marks or signs of damage nearby?",
+    "false_detection": "Could the mark be a reflection, a panel joint or a normal surface feature?",
+    "further_inspection": "Is the visible information enough, or is a closer inspection needed?"
+  },
+  "preliminary_assessment": {
+    "source": "team estimate (structures research, December 2026); not the values of the Q400 structural repair manual",
+    "status": "estimated",
+    "file": "damage_limits.yaml",
+    "limits": {
+      "scratch": {
+        "quantity": "depth_mm",
+        "Low": 0.1,
+        "Medium": 0.25,
+        "High": 0.5
+      },
+      "corrosion": {
+        "quantity": "pit_depth_mm",
+        "Low": 0.05,
+        "Medium": 0.25,
+        "High": 0.5
+      },
+      "crack": {
+        "quantity": "length_mm",
+        "High": 10.0
+      },
+      "dent": {
+        "quantity": "depth_mm",
+        "Low": 0.5,
+        "Medium": 1.5,
+        "High": 3.0
+      }
+    },
+    "actions": {
+      "Low": "record and monitor",
+      "Medium": "detailed inspection recommended",
+      "High": "engineering assessment",
+      "Critical": "urgent maintenance assessment"
+    },
+    "note": "preliminary: proposed by the system from the limits named here; the engineer decides (srm_assessment.category)"
+  },
+  "defects": [
+    {
+      "defect_id": "D01",
+      "damage_type": "unclassified (simulated patch, colour detector)",
+      "detector": {
+        "class": "dark_patch",
+        "confidence": 1.0,
+        "detections_by_class": {
+          "dark_patch": 4
+        }
+      },
+      "location": {
+        "description": "right side, 3:00 o'clock looking forward, 9.06 m aft of the forward end of the section",
+        "side": "right",
+        "zone": "right side",
+        "clock_looking_forward": "3:00",
+        "from_section_front_m": 9.06,
+        "x_m": -3.06,
+        "angle_from_top_deg": -85.6,
+        "hangar_xyz_m": [
+          -3.06,
+          6.659,
+          2.224
+        ],
+        "from_pose": "UWB position, orientation from the simulator"
+      },
+      "size_m": {
+        "along_axis": 0.151,
+        "around": 0.155
+      },
+      "inspection_image": {
+        "file": "images/IMG_000001.png",
+        "box_px": [
+          790.0,
+          247.0,
+          835.0,
+          293.0
+        ],
+        "view_angle_to_skin_normal_deg": 27.0,
+        "pixel_on_skin_mm": 3.36
+      },
+      "other_images": [
+        "images/IMG_000002.png",
+        "images/IMG_000007.png",
+        "images/IMG_000008.png"
+      ],
+      "seen_directly": true,
+      "confirmation": {
+        "status": "confirmed",
+        "detected_in_images": 4,
+        "images_showing_the_place": 1,
+        "detected_in_those": 1,
+        "not_detected_in": [],
+        "second_look": false
+      },
+      "inspection_date": "2026-12-21 12:18:24",
+      "review_status": "not reviewed",
+      "review": {
+        "reviewer": "",
+        "date": "",
+        "decision": "",
+        "checklist": {
+          "damage_type": {
+            "question": "Is the defect correctly identified (dent, scratch, lightning strike mark, paint damage)?",
+            "answer": "",
+            "note": ""
+          },
+          "surface_condition": {
+            "question": "Is there visible deformation, material loss or discoloration?",
+            "answer": "",
+            "note": ""
+          },
+          "surrounding_area": {
+            "question": "Are there other marks or signs of damage nearby?",
+            "answer": "",
+            "note": ""
+          },
+          "false_detection": {
+            "question": "Could the mark be a reflection, a panel joint or a normal surface feature?",
+            "answer": "",
+            "note": ""
+          },
+          "further_inspection": {
+            "question": "Is the visible information enough, or is a closer inspection needed?",
+            "answer": "",
+            "note": ""
+          }
+        }
+      },
+      "srm_assessment": {
+        "category": "pending",
+        "note": "size and location against the allowable damage limits of the structural repair manual",
+        "preliminary": {
+          "category": "not assessed",
+          "action": "",
+          "action_tr": "",
+          "category_range": [],
+          "reason": "no damage type was named (limits for: corrosion, crack, dent, scratch)",
+          "limits": {
+            "source": "team estimate (structures research, December 2026); not the values of the Q400 structural repair manual",
+            "status": "estimated"
+          },
+          "note": "preliminary: proposed by the system from the limits named here; the engineer decides (srm_assessment.category)"
+        }
+      },
+      "simulation_check": {
+        "placed_patch": "P1",
+        "placed_class": "dark_patch",
+        "class_agrees": "",
+        "error_m": 0.12,
+        "error_with_exact_pose_m": 0.003
+      }
+    },
+    {
+      "defect_id": "D02",
+      "damage_type": "unclassified (simulated patch, colour detector)",
+      "detector": {
+        "class": "dark_patch",
+        "confidence": 1.0,
+        "detections_by_class": {
+          "dark_patch": 4
+        }
+      },
+      "location": {
+        "description": "upper right, 2:00 o'clock looking forward, 4.01 m aft of the forward end of the section",
+        "side": "right",
+        "zone": "upper right",
+        "clock_looking_forward": "2:00",
+        "from_section_front_m": 4.015,
+        "x_m": 1.985,
+        "angle_from_top_deg": -60.1,
+        "hangar_xyz_m": [
+          1.985,
+          6.834,
+          2.791
+        ],
+        "from_pose": "UWB position, orientation from the simulator"
+      },
+      "size_m": {
+        "along_axis": 0.13,
+        "around": 0.123
+      },
+      "inspection_image": {
+        "file": "images/IMG_000006.png",
+        "box_px": [
+          689.0,
+          356.0,
+          727.0,
+          389.0
+        ],
+        "view_angle_to_skin_normal_deg": 30.2,
+        "pixel_on_skin_mm": 3.74
+      },
+      "other_images": [
+        "images/IMG_000003.png",
+        "images/IMG_000011.png",
+        "images/IMG_000012.png"
+      ],
+      "seen_directly": true,
+      "confirmation": {
+        "status": "confirmed",
+        "detected_in_images": 4,
+        "images_showing_the_place": 2,
+        "detected_in_those": 2,
+        "not_detected_in": [],
+        "second_look": false
+      },
+      "inspection_date": "2026-12-21 12:18:24",
+      "review_status": "not reviewed",
+      "review": {
+        "reviewer": "",
+        "date": "",
+        "decision": "",
+        "checklist": {
+          "damage_type": {
+            "question": "Is the defect correctly identified (dent, scratch, lightning strike mark, paint damage)?",
+            "answer": "",
+            "note": ""
+          },
+          "surface_condition": {
+            "question": "Is there visible deformation, material loss or discoloration?",
+            "answer": "",
+            "note": ""
+          },
+          "surrounding_area": {
+            "question": "Are there other marks or signs of damage nearby?",
+            "answer": "",
+            "note": ""
+          },
+          "false_detection": {
+            "question": "Could the mark be a reflection, a panel joint or a normal surface feature?",
+            "answer": "",
+            "note": ""
+          },
+          "further_inspection": {
+            "question": "Is the visible information enough, or is a closer inspection needed?",
+            "answer": "",
+            "note": ""
+          }
+        }
+      },
+      "srm_assessment": {
+        "category": "pending",
+        "note": "size and location against the allowable damage limits of the structural repair manual",
+        "preliminary": {
+          "category": "not assessed",
+          "action": "",
+          "action_tr": "",
+          "category_range": [],
+          "reason": "no damage type was named (limits for: corrosion, crack, dent, scratch)",
+          "limits": {
+            "source": "team estimate (structures research, December 2026); not the values of the Q400 structural repair manual",
+            "status": "estimated"
+          },
+          "note": "preliminary: proposed by the system from the limits named here; the engineer decides (srm_assessment.category)"
+        }
+      },
+      "simulation_check": {
+        "placed_patch": "P2",
+        "placed_class": "dark_patch",
+        "class_agrees": "",
+        "error_m": 0.015,
+        "error_with_exact_pose_m": 0.003
+      }
+    },
+    {
+      "defect_id": "D03",
+      "damage_type": "unclassified (simulated patch, colour detector)",
+      "detector": {
+        "class": "dark_patch",
+        "confidence": 1.0,
+        "detections_by_class": {
+          "dark_patch": 5
+        }
+      },
+      "location": {
+        "description": "crown (top), 12:00 o'clock looking forward, 5.49 m aft of the forward end of the section",
+        "side": "centre line",
+        "zone": "crown (top)",
+        "clock_looking_forward": "12:00",
+        "from_section_front_m": 5.493,
+        "x_m": 0.507,
+        "angle_from_top_deg": -0.4,
+        "hangar_xyz_m": [
+          0.507,
+          7.99,
+          3.465
+        ],
+        "from_pose": "UWB position, orientation from the simulator"
+      },
+      "size_m": {
+        "along_axis": 0.193,
+        "around": 0.19
+      },
+      "inspection_image": {
+        "file": "images/IMG_000011.png",
+        "box_px": [
+          231.0,
+          240.0,
+          292.0,
+          300.0
+        ],
+        "view_angle_to_skin_normal_deg": 22.7,
+        "pixel_on_skin_mm": 3.17
+      },
+      "other_images": [
+        "images/IMG_000006.png",
+        "images/IMG_000007.png",
+        "images/IMG_000014.png",
+        "images/IMG_000015.png"
+      ],
+      "seen_directly": true,
+      "confirmation": {
+        "status": "confirmed",
+        "detected_in_images": 5,
+        "images_showing_the_place": 1,
+        "detected_in_those": 1,
+        "not_detected_in": [],
+        "second_look": false
+      },
+      "inspection_date": "2026-12-21 12:18:24",
+      "review_status": "not reviewed",
+      "review": {
+        "reviewer": "",
+        "date": "",
+        "decision": "",
+        "checklist": {
+          "damage_type": {
+            "question": "Is the defect correctly identified (dent, scratch, lightning strike mark, paint damage)?",
+            "answer": "",
+            "note": ""
+          },
+          "surface_condition": {
+            "question": "Is there visible deformation, material loss or discoloration?",
+            "answer": "",
+            "note": ""
+          },
+          "surrounding_area": {
+            "question": "Are there other marks or signs of damage nearby?",
+            "answer": "",
+            "note": ""
+          },
+          "false_detection": {
+            "question": "Could the mark be a reflection, a panel joint or a normal surface feature?",
+            "answer": "",
+            "note": ""
+          },
+          "further_inspection": {
+            "question": "Is the visible information enough, or is a closer inspection needed?",
+            "answer": "",
+            "note": ""
+          }
+        }
+      },
+      "srm_assessment": {
+        "category": "pending",
+        "note": "size and location against the allowable damage limits of the structural repair manual",
+        "preliminary": {
+          "category": "not assessed",
+          "action": "",
+          "action_tr": "",
+          "category_range": [],
+          "reason": "no damage type was named (limits for: corrosion, crack, dent, scratch)",
+          "limits": {
+            "source": "team estimate (structures research, December 2026); not the values of the Q400 structural repair manual",
+            "status": "estimated"
+          },
+          "note": "preliminary: proposed by the system from the limits named here; the engineer decides (srm_assessment.category)"
+        }
+      },
+      "simulation_check": {
+        "placed_patch": "P3",
+        "placed_class": "dark_patch",
+        "class_agrees": "",
+        "error_m": 0.013,
+        "error_with_exact_pose_m": 0.002
+      }
+    },
+    {
+      "defect_id": "D04",
+      "damage_type": "unclassified (simulated patch, colour detector)",
+      "detector": {
+        "class": "dark_patch",
+        "confidence": 1.0,
+        "detections_by_class": {
+          "dark_patch": 3
+        }
+      },
+      "location": {
+        "description": "upper left, 10:30 o'clock looking forward, 7.52 m aft of the forward end of the section",
+        "side": "left",
+        "zone": "upper left",
+        "clock_looking_forward": "10:30",
+        "from_section_front_m": 7.518,
+        "x_m": -1.518,
+        "angle_from_top_deg": 48.1,
+        "hangar_xyz_m": [
+          -1.518,
+          9.001,
+          3.018
+        ],
+        "from_pose": "UWB position, orientation from the simulator"
+      },
+      "size_m": {
+        "along_axis": 0.096,
+        "around": 0.097
+      },
+      "inspection_image": {
+        "file": "images/IMG_000015.png",
+        "box_px": [
+          547.0,
+          255.0,
+          577.0,
+          285.0
+        ],
+        "view_angle_to_skin_normal_deg": 5.7,
+        "pixel_on_skin_mm": 3.22
+      },
+      "other_images": [
+        "images/IMG_000010.png",
+        "images/IMG_000018.png"
+      ],
+      "seen_directly": true,
+      "confirmation": {
+        "status": "confirmed",
+        "detected_in_images": 3,
+        "images_showing_the_place": 1,
+        "detected_in_those": 1,
+        "not_detected_in": [],
+        "second_look": false
+      },
+      "inspection_date": "2026-12-21 12:18:24",
+      "review_status": "not reviewed",
+      "review": {
+        "reviewer": "",
+        "date": "",
+        "decision": "",
+        "checklist": {
+          "damage_type": {
+            "question": "Is the defect correctly identified (dent, scratch, lightning strike mark, paint damage)?",
+            "answer": "",
+            "note": ""
+          },
+          "surface_condition": {
+            "question": "Is there visible deformation, material loss or discoloration?",
+            "answer": "",
+            "note": ""
+          },
+          "surrounding_area": {
+            "question": "Are there other marks or signs of damage nearby?",
+            "answer": "",
+            "note": ""
+          },
+          "false_detection": {
+            "question": "Could the mark be a reflection, a panel joint or a normal surface feature?",
+            "answer": "",
+            "note": ""
+          },
+          "further_inspection": {
+            "question": "Is the visible information enough, or is a closer inspection needed?",
+            "answer": "",
+            "note": ""
+          }
+        }
+      },
+      "srm_assessment": {
+        "category": "pending",
+        "note": "size and location against the allowable damage limits of the structural repair manual",
+        "preliminary": {
+          "category": "not assessed",
+          "action": "",
+          "action_tr": "",
+          "category_range": [],
+          "reason": "no damage type was named (limits for: corrosion, crack, dent, scratch)",
+          "limits": {
+            "source": "team estimate (structures research, December 2026); not the values of the Q400 structural repair manual",
+            "status": "estimated"
+          },
+          "note": "preliminary: proposed by the system from the limits named here; the engineer decides (srm_assessment.category)"
+        }
+      },
+      "simulation_check": {
+        "placed_patch": "P4",
+        "placed_class": "dark_patch",
+        "class_agrees": "",
+        "error_m": 0.075,
+        "error_with_exact_pose_m": 0.0
+      }
+    },
+    {
+      "defect_id": "D05",
+      "damage_type": "unclassified (simulated patch, colour detector)",
+      "detector": {
+        "class": "dark_patch",
+        "confidence": 1.0,
+        "detections_by_class": {
+          "dark_patch": 2
+        }
+      },
+      "location": {
+        "description": "left side, 9:00 o'clock looking forward, 2.53 m aft of the forward end of the section",
+        "side": "left",
+        "zone": "left side",
+        "clock_looking_forward": "9:00",
+        "from_section_front_m": 2.532,
+        "x_m": 3.468,
+        "angle_from_top_deg": 93.7,
+        "hangar_xyz_m": [
+          3.468,
+          9.342,
+          2.034
+        ],
+        "from_pose": "UWB position, orientation from the simulator"
+      },
+      "size_m": {
+        "along_axis": 0.157,
+        "around": 0.161
+      },
+      "inspection_image": {
+        "file": "images/IMG_000020.png",
+        "box_px": [
+          640.0,
+          247.0,
+          685.0,
+          293.0
+        ],
+        "view_angle_to_skin_normal_deg": 14.6,
+        "pixel_on_skin_mm": 3.5
+      },
+      "other_images": [
+        "images/IMG_000013.png"
+      ],
+      "seen_directly": true,
+      "confirmation": {
+        "status": "confirmed",
+        "detected_in_images": 2,
+        "images_showing_the_place": 1,
+        "detected_in_those": 1,
+        "not_detected_in": [],
+        "second_look": false
+      },
+      "inspection_date": "2026-12-21 12:18:24",
+      "review_status": "not reviewed",
+      "review": {
+        "reviewer": "",
+        "date": "",
+        "decision": "",
+        "checklist": {
+          "damage_type": {
+            "question": "Is the defect correctly identified (dent, scratch, lightning strike mark, paint damage)?",
+            "answer": "",
+            "note": ""
+          },
+          "surface_condition": {
+            "question": "Is there visible deformation, material loss or discoloration?",
+            "answer": "",
+            "note": ""
+          },
+          "surrounding_area": {
+            "question": "Are there other marks or signs of damage nearby?",
+            "answer": "",
+            "note": ""
+          },
+          "false_detection": {
+            "question": "Could the mark be a reflection, a panel joint or a normal surface feature?",
+            "answer": "",
+            "note": ""
+          },
+          "further_inspection": {
+            "question": "Is the visible information enough, or is a closer inspection needed?",
+            "answer": "",
+            "note": ""
+          }
+        }
+      },
+      "srm_assessment": {
+        "category": "pending",
+        "note": "size and location against the allowable damage limits of the structural repair manual",
+        "preliminary": {
+          "category": "not assessed",
+          "action": "",
+          "action_tr": "",
+          "category_range": [],
+          "reason": "no damage type was named (limits for: corrosion, crack, dent, scratch)",
+          "limits": {
+            "source": "team estimate (structures research, December 2026); not the values of the Q400 structural repair manual",
+            "status": "estimated"
+          },
+          "note": "preliminary: proposed by the system from the limits named here; the engineer decides (srm_assessment.category)"
+        }
+      },
+      "simulation_check": {
+        "placed_patch": "P5",
+        "placed_class": "dark_patch",
+        "class_agrees": "",
+        "error_m": 0.092,
+        "error_with_exact_pose_m": 0.002
+      }
+    }
+  ],
+  "left_out": {
+    "rule": "Unity: red regions whose colour is not the test patches' as rendered in this scene (colour detector only)",
+    "patch_colour": [
+      115,
+      8,
+      8
+    ],
+    "limit_levels": 20,
+    "regions": [
+      {
+        "image": "IMG_000019.png",
+        "box": [
+          150,
+          355,
+          275,
+          449
+        ],
+        "colour": [
+          80,
+          23,
+          23
+        ],
+        "images": [
+          "IMG_000019.png",
+          "IMG_000020.png"
+        ]
+      }
+    ]
+  }
+}

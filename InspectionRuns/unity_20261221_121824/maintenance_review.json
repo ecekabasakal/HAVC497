@@ -1,0 +1,208 @@
+{
+    "run": "unity_20261221_121824",
+    "aircraft": "De Havilland Canada Dash 8-400 (Q400)",
+    "inspection_date": "2026-12-21 12:18:24",
+    "saved": "2026-12-21 13:31",
+    "reviews": [
+        {
+            "defect_id": "D01",
+            "reviewer": "Ece Kabasakal",
+            "date": "2026-12-21 13:26",
+            "decision": "Closer inspection needed",
+            "category": "pending",
+            "note": "Position error 120 mm with UWB. Closer image needed before a decision.",
+            "checklist": [
+                {
+                    "item": "damage_type",
+                    "question": "Is the defect correctly identified (dent, scratch, lightning strike mark, paint damage)?",
+                    "answer": "No",
+                    "note": "type not named"
+                },
+                {
+                    "item": "surface_condition",
+                    "question": "Is there visible deformation, material loss or discoloration?",
+                    "answer": "Yes",
+                    "note": "dark discoloration"
+                },
+                {
+                    "item": "surrounding_area",
+                    "question": "Are there other marks or signs of damage nearby?",
+                    "answer": "No",
+                    "note": ""
+                },
+                {
+                    "item": "false_detection",
+                    "question": "Could the mark be a reflection, a panel joint or a normal surface feature?",
+                    "answer": "No",
+                    "note": ""
+                },
+                {
+                    "item": "further_inspection",
+                    "question": "Is the visible information enough, or is a closer inspection needed?",
+                    "answer": "No",
+                    "note": "seen in one image only from this side"
+                }
+            ]
+        },
+        {
+            "defect_id": "D02",
+            "reviewer": "Ece Kabasakal",
+            "date": "2026-12-21 13:27",
+            "decision": "Confirmed damage",
+            "category": "Medium",
+            "note": "Confirmed in 4 images. Detailed inspection recommended.",
+            "checklist": [
+                {
+                    "item": "damage_type",
+                    "question": "Is the defect correctly identified (dent, scratch, lightning strike mark, paint damage)?",
+                    "answer": "No",
+                    "note": "color detector only"
+                },
+                {
+                    "item": "surface_condition",
+                    "question": "Is there visible deformation, material loss or discoloration?",
+                    "answer": "Yes",
+                    "note": "discoloration, possible paint loss"
+                },
+                {
+                    "item": "surrounding_area",
+                    "question": "Are there other marks or signs of damage nearby?",
+                    "answer": "No",
+                    "note": ""
+                },
+                {
+                    "item": "false_detection",
+                    "question": "Could the mark be a reflection, a panel joint or a normal surface feature?",
+                    "answer": "No",
+                    "note": ""
+                },
+                {
+                    "item": "further_inspection",
+                    "question": "Is the visible information enough, or is a closer inspection needed?",
+                    "answer": "Yes",
+                    "note": ""
+                }
+            ]
+        },
+        {
+            "defect_id": "D03",
+            "reviewer": "Ece Kabasakal",
+            "date": "2026-12-21 13:22",
+            "decision": "Confirmed damage",
+            "category": "Low",
+            "note": "Simulated test patch, confirmed in 5 images.\n",
+            "checklist": [
+                {
+                    "item": "damage_type",
+                    "question": "Is the defect correctly identified (dent, scratch, lightning strike mark, paint damage)?",
+                    "answer": "No",
+                    "note": ""
+                },
+                {
+                    "item": "surface_condition",
+                    "question": "Is there visible deformation, material loss or discoloration?",
+                    "answer": "No",
+                    "note": ""
+                },
+                {
+                    "item": "surrounding_area",
+                    "question": "Are there other marks or signs of damage nearby?",
+                    "answer": "",
+                    "note": ""
+                },
+                {
+                    "item": "false_detection",
+                    "question": "Could the mark be a reflection, a panel joint or a normal surface feature?",
+                    "answer": "",
+                    "note": ""
+                },
+                {
+                    "item": "further_inspection",
+                    "question": "Is the visible information enough, or is a closer inspection needed?",
+                    "answer": "",
+                    "note": ""
+                }
+            ]
+        },
+        {
+            "defect_id": "D04",
+            "reviewer": "Ece Kabasakal",
+            "date": "2026-12-21 13:29",
+            "decision": "False detection",
+            "category": "pending",
+            "note": "Demo entry: marked as false detection for the record test.",
+            "checklist": [
+                {
+                    "item": "damage_type",
+                    "question": "Is the defect correctly identified (dent, scratch, lightning strike mark, paint damage)?",
+                    "answer": "No",
+                    "note": ""
+                },
+                {
+                    "item": "surface_condition",
+                    "question": "Is there visible deformation, material loss or discoloration?",
+                    "answer": "No",
+                    "note": ""
+                },
+                {
+                    "item": "surrounding_area",
+                    "question": "Are there other marks or signs of damage nearby?",
+                    "answer": "No",
+                    "note": ""
+                },
+                {
+                    "item": "false_detection",
+                    "question": "Could the mark be a reflection, a panel joint or a normal surface feature?",
+                    "answer": "Yes",
+                    "note": "small mark, may be a panel joint"
+                },
+                {
+                    "item": "further_inspection",
+                    "question": "Is the visible information enough, or is a closer inspection needed?",
+                    "answer": "Yes",
+                    "note": ""
+                }
+            ]
+        },
+        {
+            "defect_id": "D05",
+            "reviewer": "Ece Kabasakal",
+            "date": "2026-12-21 13:30",
+            "decision": "Confirmed damage",
+            "category": "Low",
+            "note": "Confirmed in 2 images. Record and monitor.",
+            "checklist": [
+                {
+                    "item": "damage_type",
+                    "question": "Is the defect correctly identified (dent, scratch, lightning strike mark, paint damage)?",
+                    "answer": "No",
+                    "note": "type not named"
+                },
+                {
+                    "item": "surface_condition",
+                    "question": "Is there visible deformation, material loss or discoloration?",
+                    "answer": "Yes",
+                    "note": "discoloration"
+                },
+                {
+                    "item": "surrounding_area",
+                    "question": "Are there other marks or signs of damage nearby?",
+                    "answer": "No",
+                    "note": ""
+                },
+                {
+                    "item": "false_detection",
+                    "question": "Could the mark be a reflection, a panel joint or a normal surface feature?",
+                    "answer": "No",
+                    "note": ""
+                },
+                {
+                    "item": "further_inspection",
+                    "question": "Is the visible information enough, or is a closer inspection needed?",
+                    "answer": "Yes",
+                    "note": ""
+                }
+            ]
+        }
+    ]
+}
